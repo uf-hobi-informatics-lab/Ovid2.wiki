@@ -27,6 +27,7 @@ Which links you see depends on your [role](Authentication-roles).
 | | Pipelines | saved configs, packages, formatters, mappers | [Pipelines](Pipelines) |
 | | Jobs | history, live run pages, reports | [Jobs & runs](Jobs-runs) |
 | Explore | Data Space | browse, inspect and export any table | [Data Space](Data-Space-explorer) |
+| | Reports | design, organise, share and export research reports | [Report Studio](Report-Studio) |
 | Configure | Storage accounts | connections and addresses | [Storage & warehouses](Storage-accounts-warehouses) |
 | | Warehouses | compute engines | [Storage & warehouses](Storage-accounts-warehouses) |
 | | LLMs, Secrets, CDMs, Settings, Setup wizard | configuration | [Configure](Configure-LLMs-secrets-CDMs-settings-setup) |

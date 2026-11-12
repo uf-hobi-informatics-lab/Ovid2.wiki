@@ -51,6 +51,7 @@
 - [Vocabularies](Vocabularies)
 - [Data lineage](Data-lineage)
 - [Reading a health report](Reading-a-health-report)
+- [Report Studio](Report-Studio)
 - [Privacy & identifiers](Privacy-identifiers)
 
 **07 · [Authoring pipelines](Authoring-pipelines)**

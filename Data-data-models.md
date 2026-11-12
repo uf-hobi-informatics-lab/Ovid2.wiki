@@ -10,6 +10,7 @@ run Ovid2 to read it.
 - **[Vocabularies](Vocabularies)** — ICD, LOINC, SNOMED, RxNorm, NDC and OMOP concepts.
 - **[Data lineage](Data-lineage)** — Trace any value back to its source row and rule.
 - **[Reading a health report](Reading-a-health-report)** — Interpret EDC checks and health panels.
+- **[Report Studio](Report-Studio)** — Design, share and export reports from your runs.
 - **[Privacy & identifiers](Privacy-identifiers)** — Hashed ids, tokens, and what never leaves the executor.
 
 ## Four questions to ask of any delivery
@@ -23,7 +24,8 @@ run Ovid2 to read it.
 3. **What was corrected or removed?** Every fixer logs an event per table.
    → [Data lineage](Data-lineage#what-the-fixers-changed)
 4. **How good is it?** Run a health check and read the report. →
-   [Reading a health report](Reading-a-health-report)
+   [Reading a health report](Reading-a-health-report); turn it into a
+   shareable, exportable report in the [Report Studio](Report-Studio)
 
 > [!TIP]
 > Every CDM can be browsed in the web panel under **Configure → CDMs**:

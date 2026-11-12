@@ -5,7 +5,7 @@ Everything you need to run, understand and extend **Ovid2** — the domain-agnos
 ## Start here
 
 - **Operator** — You run pipelines, schedule jobs, watch them finish and hand the results on. Start with installation and the web panel tour. Start with: [Getting started](Getting-started), [First run — local, no Docker](First-run-local-no-Docker), [The web control panel](The-web-control-panel), [Running jobs](Running-jobs).
-- **Researcher** — You consume the data. Learn what each CDM contains, how values are mapped and corrected, and how to read a data-quality report. Start with: [Data & data models](Data-data-models), [Data lineage](Data-lineage), [Reading a health report](Reading-a-health-report), [Glossary](Glossary).
+- **Researcher** — You consume the data. Learn what each CDM contains, how values are mapped and corrected, and how to read a data-quality report. Start with: [Data & data models](Data-data-models), [Data lineage](Data-lineage), [Reading a health report](Reading-a-health-report), [Report Studio](Report-Studio), [Glossary](Glossary).
 - **Developer** — You author pipelines or extend the framework — formatters, mappers, fixers, drivers, engines, CDMs. Start with the architecture. Start with: [Architecture](Architecture), [Authoring pipelines](Authoring-pipelines), [Developer guide](Developer-guide), [Reference](Reference).
 - **Administrator** — You deploy and secure Ovid2 for a team — systemd services, SSO and roles, secrets, the Docker image, upgrades. Start with: [Operations & security](Operations-security), [Authentication & roles](Authentication-roles), [Secrets](Secrets), [Configuration](Configuration).
 

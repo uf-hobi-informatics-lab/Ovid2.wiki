@@ -4,7 +4,9 @@ A `health` or `dq_checks` run produces:
 
 - a **results table**, `dcq_results`, at its output address: one row per
   check per metric;
-- a **report** at `/runs/<instance_id>/report` in the web panel.
+- a **report** at `/runs/<instance_id>/report` in the web panel. Press
+  **Open in Report Studio** there to build a designed, shareable and
+  exportable report from it (see [Report Studio](Report-Studio)).
 
 ## Outcomes
 
@@ -64,4 +66,4 @@ can see exactly which checks a cycle contains.
 
 ---
 
-← Previous: [Data lineage](Data-lineage) · Next: [Privacy & identifiers](Privacy-identifiers) →
+← Previous: [Data lineage](Data-lineage) · Next: [Report Studio](Report-Studio) →

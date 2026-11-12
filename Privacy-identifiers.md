@@ -43,4 +43,4 @@ hour.
 
 ---
 
-← Previous: [Reading a health report](Reading-a-health-report) · Next: [Authoring pipelines](Authoring-pipelines) →
+← Previous: [Report Studio](Report-Studio) · Next: [Authoring pipelines](Authoring-pipelines) →
