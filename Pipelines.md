@@ -114,4 +114,4 @@ Authoring guide: [Authoring pipelines](Authoring-pipelines).
 
 ---
 
-← Previous: [Submit — the job builder](Submit-the-job-builder) · Next: [Jobs & runs](Jobs-runs) →
+← Previous: [Submit — the job builder](Submit-the-job-builder) · Next: [Pipeline navigator](Pipeline-navigator) →

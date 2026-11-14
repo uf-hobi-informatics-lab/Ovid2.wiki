@@ -55,4 +55,4 @@ by part. See [Reading a health report](Reading-a-health-report).
 
 ---
 
-← Previous: [Pipelines](Pipelines) · Next: [Data Space explorer](Data-Space-explorer) →
+← Previous: [Pipeline navigator](Pipeline-navigator) · Next: [Data Space explorer](Data-Space-explorer) →

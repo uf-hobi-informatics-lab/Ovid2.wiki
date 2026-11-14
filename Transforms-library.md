@@ -128,6 +128,12 @@ Parameters for every op: [Transforms catalogue](Transforms-catalogue).
 
 To write a new op, see [Extending Ovid2](Extending-Ovid2#add-a-transform).
 
+## Applying a UDF from the navigator
+
+The [pipeline navigator](Pipeline-navigator) applies a computed
+column, a chain of functions or an existing chain to a field or table in
+one step, and shows where every chain is used.
+
 ---
 
 ← Previous: [Fixer chains](Fixer-chains) · Next: [Validate & test](Validate-test) →

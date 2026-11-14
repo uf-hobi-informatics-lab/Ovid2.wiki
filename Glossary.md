@@ -28,6 +28,10 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **CDM** — Common Data Model — the target table shapes, keys and allowed values
   (`pcornet_7_0`, `omop_5_3`). → [Data models](Data-models-CDMs)
 
+- **Column role** — What an op does to columns — reads, writes, drops rows — declared beside
+  each transform, mapper op and fixer. The [navigator](#navigator) uses it
+  to draw per-field lineage. → [Extending Ovid2](Extending-Ovid2)
+
 - **Composite key** — The columns that identify a row in a CDM table, used to de-duplicate
   (e.g. `PATID` for `DEMOGRAPHIC`).
 
@@ -69,7 +73,7 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **Formatter** — A spec that builds one CDM table from raw sources.
   → [Formatter specs](Formatter-specs)
 
-## H–M
+## H–N
 
 - **Health check** — A declarative data-quality check — an EDC DC query or an Ovid2-native
   panel (freshness, null rate, orphan keys, …).
@@ -90,6 +94,10 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **MCP** — Model Context Protocol — the standard Agent Ovid uses to expose tools to
   AI clients. → [Agent Ovid (MCP)](Agent-Ovid-MCP)
 
+- **Navigator** — The web page (**Operate → Navigator**) that shows every pipeline down to
+  each field and the ordered functions applied to it, with the YAML behind
+  each step. → [Pipeline navigator](Pipeline-navigator)
+
 ## P–Z
 
 - **Pipeline (package)** — A Python package under `ovid2_pipelines.<name>` holding one source's
@@ -109,6 +117,11 @@ Terms are alphabetical. Each entry links to the page that explains it.
 
 - **Trigger** — How a pipeline config starts a job: `manual`, `cron`, `interval` or
   `watch`. → [Scheduling](Scheduling)
+
+- **UDF** — A user-defined transform: a declarative computed column
+  (`derive_column`, a checked Spark-SQL expression) or chain of library
+  functions, run in the *transform* stage. Python UDFs are not supported.
+  → [Transforms](Transforms-library#applying-a-udf-from-the-navigator)
 
 - **Valueset** — The bounded list of allowed values for a CDM column (e.g. PCORnet
   `DX_TYPE`).
