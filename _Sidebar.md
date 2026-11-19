@@ -17,7 +17,7 @@
 - [Connections & addresses](Connections-addresses)
 - [The Data Space](The-Data-Space)
 - [Pipelines & job kinds](Pipelines-job-kinds)
-- [The five ETL stages](The-five-ETL-stages)
+- [The ETL stages](The-ETL-stages)
 - [Engines](Engines)
 - [Data models (CDMs)](Data-models-CDMs)
 - [Trust model](Trust-model)
@@ -65,6 +65,7 @@
 - [Validate & test](Validate-test)
 
 **08 · [Assistant & agents](Assistant-agents)**
+- [Sessions, history & context](Sessions-history-context)
 - [Assistant tools](Assistant-tools)
 - [Agent Ovid (MCP)](Agent-Ovid-MCP)
 - [Approvals](Approvals)

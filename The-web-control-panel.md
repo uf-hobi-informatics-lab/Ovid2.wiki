@@ -9,12 +9,37 @@ the MCP server and scripts use, so nothing is possible only in the browser.
 | Region | Contents |
 | --- | --- |
 | **Top bar** | the Ovid2 wordmark (home), the page title on narrow screens, the light/dark toggle |
-| **Left drawer** | navigation in five groups, collapsible to an icon rail |
+| **Left drawer** | navigation in five groups (*Operate*, *Explore*, *Configure*, *Access*, *System*), collapsible to an icon rail |
 | **Main area** | the current page |
 | **Right rail** | the command palette, the *Appearance* panel, and the *Agent Ovid* assistant |
 
 The drawer adapts to the screen: it shows full labels on wide screens, an
 icon rail on medium ones, and a hamburger menu on phones.
+
+### The left menu
+
+The menu is compact, so the whole list fits on a typical laptop screen.
+The *Navigation* size in the [Appearance](Appearance) panel still
+overrides the default text size.
+
+When the menu is taller than the window, the list scrolls on its own and
+fades at the top or bottom edge. A **▾ N more** button at the bottom
+counts the items hidden below the fold; click it to scroll them into
+view. On load, the menu scrolls so the current page's item is visible.
+
+### Assistant panel
+
+The **Agent Ovid** button on the right rail opens the assistant. Its
+header has these controls:
+
+- **Session history** opens the list of saved conversations;
+- **Search sessions** searches their titles and messages;
+- the **context meter** shows how much of the model's context the last
+  turn used;
+- **New session** starts a fresh conversation.
+
+Every conversation is saved on the server as a session. See
+[Sessions, history & context](Sessions-history-context).
 
 ## Navigation map
 
@@ -24,8 +49,10 @@ Which links you see depends on your [role](Authentication-roles).
 | --- | --- | --- | --- |
 | Operate | Dashboard | queue, recent runs, environment checks | [Dashboard](Dashboard) |
 | | Submit | the graphical job builder | [Submit](Submit-the-job-builder) |
-| | Pipelines | saved configs, packages, formatters, mappers | [Pipelines](Pipelines) |
+| | Pipelines | saved pipeline configs: run, edit, schedule | [Pipelines](Pipelines) |
+| | Packages | installed pipeline packages, the pipeline builder, **Delete package** | [Pipeline packages](Pipelines#pipeline-packages) |
 | | Navigator | every pipeline → table → field → function, and UDFs | [Pipeline navigator](Pipeline-navigator) |
+| | Transforms | the reusable transform library (UDFs) | [Transform library](Pipelines#transform-library) |
 | | Jobs | history, live run pages, reports | [Jobs & runs](Jobs-runs) |
 | Explore | Data Space | browse, inspect and export any table | [Data Space](Data-Space-explorer) |
 | | Reports | design, organise, share and export research reports | [Report Studio](Report-Studio) |
@@ -65,6 +92,7 @@ role or secret file), it is a drop-down list rather than a text box.
 - **[Dashboard](Dashboard)** — The at-a-glance view.
 - **[Submit](Submit-the-job-builder)** — Build and launch a job visually.
 - **[Pipelines](Pipelines)** — Saved configs and pipeline packages.
+- **[Navigator](Pipeline-navigator)** — Field-level lineage and UDFs.
 - **[Jobs & runs](Jobs-runs)** — History, live canvas, reports.
 - **[Data Space](Data-Space-explorer)** — Browse, inspect and export tables.
 - **[Storage & warehouses](Storage-accounts-warehouses)** — Connections, addresses, engines.

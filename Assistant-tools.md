@@ -81,4 +81,4 @@ test checks the catalogue against this list on every commit.
 
 ---
 
-← Previous: [Assistant & agents](Assistant-agents) · Next: [Agent Ovid (MCP)](Agent-Ovid-MCP) →
+← Previous: [Sessions, history & context](Sessions-history-context) · Next: [Agent Ovid (MCP)](Agent-Ovid-MCP) →

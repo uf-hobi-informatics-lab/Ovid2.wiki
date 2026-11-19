@@ -64,4 +64,4 @@ The complete, generated table is in [Run kinds](Run-kinds).
 
 ---
 
-← Previous: [The Data Space](The-Data-Space) · Next: [The five ETL stages](The-five-ETL-stages) →
+← Previous: [The Data Space](The-Data-Space) · Next: [The ETL stages](The-ETL-stages) →

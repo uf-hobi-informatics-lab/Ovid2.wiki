@@ -38,6 +38,18 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **Connection** — *How* to reach a storage system: type, endpoint, and a reference to its
   secret. Reused by many addresses. → [Storage](Connections-addresses)
 
+- **Context rot** — An assistant's answers getting worse in a long chat as the
+  conversation nears the model's [context window](#context-window):
+  earlier details are lost, or it contradicts or repeats itself. Fix it
+  with a new [session](#session-assistant).
+  → [Sessions, history & context](Sessions-history-context#the-context-meter)
+
+- **Context window** — The most tokens a language model reads per request: system prompt,
+  tool catalogue, saved conversation and new message. It is set by the
+  LLM connection's `context_window` (default `128000`), and shown by the
+  assistant's context meter.
+  → [Sessions, history & context](Sessions-history-context#the-context-meter)
+
 - **Contract test** — A test under `tests/contract/` that enforces a repository-wide
   invariant. → [Invariants](Invariants-contract-tests)
 
@@ -58,6 +70,11 @@ Terms are alphabetical. Each entry links to the page that explains it.
 
 - **Driver** — The code that talks to one storage type (`disc`, `s3`, `snowflake`, …).
   → [Drivers & engines](Drivers-engines)
+
+- **DuckFrame** — The lazy, PySpark-shaped DataFrame of the `duckdb` engine
+  (`core/engines/_duck_frame.py`). Shared code written against the engine
+  DSL runs on it unchanged, and nothing executes until the final write.
+  → [Engines](Engines)
 
 - **Engine** — The compute backend: `pyspark`, `databricks_spark`, `snowpark` or
   `duckdb`. → [Engines](Engines)
@@ -100,6 +117,11 @@ Terms are alphabetical. Each entry links to the page that explains it.
 
 ## P–Z
 
+- **Package trash** — Where a deleted pipeline package goes:
+  `$XDG_STATE_HOME/ovid2/trash/pipelines/<name>-<timestamp>/`, with the
+  run configs deleted alongside it. Restore it with `mv`.
+  → [Pipeline navigator](Pipeline-navigator)
+
 - **Pipeline (package)** — A Python package under `ovid2_pipelines.<name>` holding one source's
   formatters, mappers, dictionaries and fixer chains.
   → [Pipelines](Pipelines-job-kinds)
@@ -109,11 +131,21 @@ Terms are alphabetical. Each entry links to the page that explains it.
 
 - **Report cycle (package)** — A named set of EDC checks for one quarterly release (e.g. `20r1`).
 
+- **Session (assistant)** — One saved conversation with the in-panel assistant: its messages, a
+  generated title and token counters. Sessions are stored on the server,
+  reopened from the history menu and found by keyword search.
+  → [Sessions, history & context](Sessions-history-context)
+
 - **Stager** — The bridge that moves data between an engine and a driver (e.g. Snowpark
   ↔ S3).
 
 - **Transform** — A CDM-agnostic DataFrame op (`trim`, `dedup`, `unpivot`, …) from the
   public library. → [Transforms](Transforms-library)
+
+- **Transform stage** — The optional ETL stage between *deduplicate* and *map* that applies the
+  transform chains assigned in `<pipeline>/transforms/assignments.yaml`.
+  A pipeline without assignments skips it.
+  → [Transforms](Transforms-library#assign-it-to-a-pipeline-recommended)
 
 - **Trigger** — How a pipeline config starts a job: `manual`, `cron`, `interval` or
   `watch`. → [Scheduling](Scheduling)

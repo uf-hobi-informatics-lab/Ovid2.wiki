@@ -7,7 +7,7 @@ This chapter introduces them in dependency order.
 - **[Connections & addresses](Connections-addresses)** — How Ovid2 reaches storage, and why an address is an exact location.
 - **[The Data Space](The-Data-Space)** — Every storage account as one browsable folder tree.
 - **[Pipelines & kinds](Pipelines-job-kinds)** — Pipeline packages, saved configs, and the seven job kinds.
-- **[The five ETL stages](The-five-ETL-stages)** — Format, deduplicate, map, fix, write: what each stage guarantees.
+- **[The ETL stages](The-ETL-stages)** — Format, deduplicate, transform, map, fix, then write: what each stage guarantees.
 - **[Engines](Engines)** — PySpark, Databricks, Snowpark, DuckDB, and how to choose.
 - **[Data models](Data-models-CDMs)** — How a CDM is described as YAML, so the engine stays CDM-agnostic.
 - **[Trust model](Trust-model)** — Agent → API → executor, scoped secrets, and approval gates.
