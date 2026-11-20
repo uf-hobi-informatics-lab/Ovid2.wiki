@@ -83,6 +83,7 @@
 - [Repository tour](Repository-tour)
 - [Invariants & contract tests](Invariants-contract-tests)
 - [Extending Ovid2](Extending-Ovid2)
+- [Domain packs](Domain-packs)
 - [Portable engine code](Portable-engine-code)
 - [Events & renderers](Events-renderers)
 - [Testing](Testing)
