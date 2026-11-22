@@ -27,6 +27,7 @@
 - [Dashboard](Dashboard)
 - [Submit — the job builder](Submit-the-job-builder)
 - [Pipelines](Pipelines)
+- [Workflows](Workflows)
 - [Pipeline navigator](Pipeline-navigator)
 - [Jobs & runs](Jobs-runs)
 - [Data Space explorer](Data-Space-explorer)

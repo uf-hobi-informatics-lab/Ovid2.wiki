@@ -8,13 +8,34 @@ the MCP server and scripts use, so nothing is possible only in the browser.
 
 | Region | Contents |
 | --- | --- |
-| **Top bar** | the Ovid2 wordmark (home), the page title on narrow screens, the light/dark toggle |
-| **Left drawer** | navigation in five groups (*Operate*, *Explore*, *Configure*, *Access*, *System*), collapsible to an icon rail |
+| **Top bar** | the animated Ovid2 mark and wordmark (home link), your user chip and *Logout* |
+| **Left drawer** | the menu button, then navigation in five groups (*Operate*, *Explore*, *Configure*, *Access*, *System*); collapsible to an icon rail |
 | **Main area** | the current page |
 | **Right rail** | the command palette, the *Appearance* panel, and the *Agent Ovid* assistant |
 
-The drawer adapts to the screen: it shows full labels on wide screens, an
-icon rail on medium ones, and a hamburger menu on phones.
+The drawer adapts to the screen. On wide and medium screens the **menu
+button** (☰) sits at the top of the drawer and switches between full labels
+and a compact icon rail. The button stays in the same place either way, and
+the choice is remembered. On phones the drawer is hidden, and the menu
+button is in the top bar.
+
+### The Ovid2 mark
+
+The leaf mark next to *Ovid2* shows pipeline activity:
+
+| Mark | Meaning |
+| --- | --- |
+| breathing gently, blue gradient | nothing is running |
+| leaves lighting up in turn (O → I → D) | a job is running or queued |
+| left / centre / right leaf highlighted | the job on this page is reading, transforming or writing |
+| green rustle | the job on this page finished |
+| amber stem | a data-quality check on this job reported exceptions |
+| red, drooping | the job on this page failed |
+
+On a job page the mark follows that job. On every other page it shows
+whether *any* job you can see is running. The browser-tab icon follows the
+same colours. If your operating system asks for reduced motion, the mark
+changes colour but does not move.
 
 ### The left menu
 
@@ -50,6 +71,7 @@ Which links you see depends on your [role](Authentication-roles).
 | Operate | Dashboard | queue, recent runs, environment checks | [Dashboard](Dashboard) |
 | | Submit | the graphical job builder | [Submit](Submit-the-job-builder) |
 | | Pipelines | saved pipeline configs: run, edit, schedule | [Pipelines](Pipelines) |
+| | Workflows | chain pipelines on a canvas; triggers, runs, rollback | [Workflows](Workflows) |
 | | Packages | installed pipeline packages, the pipeline builder, **Delete package** | [Pipeline packages](Pipelines#pipeline-packages) |
 | | Navigator | every pipeline → table → field → function, and UDFs | [Pipeline navigator](Pipeline-navigator) |
 | | Transforms | the reusable transform library (UDFs) | [Transform library](Pipelines#transform-library) |
@@ -92,6 +114,7 @@ role or secret file), it is a drop-down list rather than a text box.
 - **[Dashboard](Dashboard)** — The at-a-glance view.
 - **[Submit](Submit-the-job-builder)** — Build and launch a job visually.
 - **[Pipelines](Pipelines)** — Saved configs and pipeline packages.
+- **[Workflows](Workflows)** — Chain pipelines on a canvas.
 - **[Navigator](Pipeline-navigator)** — Field-level lineage and UDFs.
 - **[Jobs & runs](Jobs-runs)** — History, live canvas, reports.
 - **[Data Space](Data-Space-explorer)** — Browse, inspect and export tables.

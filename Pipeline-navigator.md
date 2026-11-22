@@ -128,4 +128,4 @@ to explain why a field holds the value it does.
 
 ---
 
-← Previous: [Pipelines](Pipelines) · Next: [Jobs & runs](Jobs-runs) →
+← Previous: [Workflows](Workflows) · Next: [Jobs & runs](Jobs-runs) →
