@@ -21,7 +21,7 @@ For any column of any table you can read, in the pipeline package:
 | What did the CDM require? | `resources/cdms/<cdm>/tables/<table>.yaml` and `valuesets/` |
 
 The web panel shows all of this. The quickest way is the
-[pipeline navigator](Pipeline-navigator) (**Operate →
+[pipeline navigator](Atlas-navigator) (**Operate →
 Navigator**). Pick a package, a table and a field to see every function
 applied to it, stage by stage (format → deduplicate → transform → map →
 fix). Click any step to open the YAML that defines it. The navigator reads

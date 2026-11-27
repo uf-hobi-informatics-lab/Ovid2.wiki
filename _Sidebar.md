@@ -28,12 +28,13 @@
 - [Submit — the job builder](Submit-the-job-builder)
 - [Pipelines](Pipelines)
 - [Workflows](Workflows)
-- [Pipeline navigator](Pipeline-navigator)
+- [Atlas (navigator)](Atlas-navigator)
 - [Jobs & runs](Jobs-runs)
 - [Data Space explorer](Data-Space-explorer)
 - [Storage accounts & warehouses](Storage-accounts-warehouses)
 - [Configure — LLMs, secrets, CDMs, settings, setup](Configure-LLMs-secrets-CDMs-settings-setup)
 - [Administration — users & approvals](Administration-users-approvals)
+- [Workspaces](Workspaces)
 - [Appearance](Appearance)
 
 **05 · [Running jobs](Running-jobs)**

@@ -307,4 +307,4 @@ stored in `scheduler.db`. The REST API is under `/api/v1/workflows` and
 
 ---
 
-← Previous: [Pipelines](Pipelines) · Next: [Pipeline navigator](Pipeline-navigator) →
+← Previous: [Pipelines](Pipelines) · Next: [Atlas (navigator)](Atlas-navigator) →

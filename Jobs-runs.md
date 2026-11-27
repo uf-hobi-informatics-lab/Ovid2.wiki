@@ -22,6 +22,11 @@ The status bar shows the job state and its actions:
 | ▶ **Rerun** | finished | submits an identical job with a new instance id |
 | **Download export** | finished export job | downloads the exported file |
 
+To **pause** a running job at the next table boundary (and resume it), use
+‖ / ▶ on its card in the [Atlas](Atlas-navigator#running-pausing-cancelling) or
+`POST /api/v1/jobs/{id}/pause|resume` — see
+[Pause and resume](Monitoring-control#pause-and-resume).
+
 Launch and rerun check the output first. If it already holds tables, an
 in-page dialog lists them and asks you to confirm; *Cancel* sends nothing.
 
@@ -55,4 +60,4 @@ by part. See [Reading a health report](Reading-a-health-report).
 
 ---
 
-← Previous: [Pipeline navigator](Pipeline-navigator) · Next: [Data Space explorer](Data-Space-explorer) →
+← Previous: [Atlas (navigator)](Atlas-navigator) · Next: [Data Space explorer](Data-Space-explorer) →

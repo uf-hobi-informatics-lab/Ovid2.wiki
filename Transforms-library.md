@@ -114,8 +114,8 @@ ops:
 | reshape | `select_columns`, `drop_columns`, `reduce`, `explode`, `unpivot`, `pivot`, `add_row_number`, `rank`, `dense_rank` |
 | sampling | `random_sample`, `limit`, `stratified_sample`, `head_by_group` |
 
-The window-based ops (`add_row_number`, `rank`, `dense_rank`,
-`stratified_sample`, `head_by_group`) need a Spark-family engine.
+Every op, including the window-based ones (`add_row_number`, `rank`,
+`dense_rank`, `stratified_sample`, `head_by_group`), runs on every engine.
 Parameters for every op: [Transforms catalogue](Transforms-catalogue).
 
 ## Discover and validate
@@ -130,7 +130,7 @@ To write a new op, see [Extending Ovid2](Extending-Ovid2#add-a-transform).
 
 ## Applying a UDF from the navigator
 
-The [pipeline navigator](Pipeline-navigator) applies a computed
+The [pipeline navigator](Atlas-navigator) applies a computed
 column, a chain of functions or an existing chain to a field or table in
 one step, and shows where every chain is used.
 

@@ -29,7 +29,7 @@ Terms are alphabetical. Each entry links to the page that explains it.
   (`pcornet_7_0`, `omop_5_3`). → [Data models](Data-models-CDMs)
 
 - **Column role** — What an op does to columns — reads, writes, drops rows — declared beside
-  each transform, mapper op and fixer. The [navigator](#navigator) uses it
+  each transform, mapper op and fixer. The [navigator](#navigator-ovid-atlas) uses it
   to draw per-field lineage. → [Extending Ovid2](Extending-Ovid2)
 
 - **Composite key** — The columns that identify a row in a CDM table, used to de-duplicate
@@ -117,16 +117,22 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **MCP** — Model Context Protocol — the standard Agent Ovid uses to expose tools to
   AI clients. → [Agent Ovid (MCP)](Agent-Ovid-MCP)
 
-- **Navigator** — The web page (**Operate → Navigator**) that shows every pipeline down to
-  each field and the ordered functions applied to it, with the YAML behind
-  each step. → [Pipeline navigator](Pipeline-navigator)
+- **Navigator (Ovid Atlas)** — The web page (**Operate → Navigator**) that draws the whole workspace as
+  one board — every workflow and saved pipeline across storage, compute and
+  algorithms — where you run, pause, resume and edit pipelines, and trace
+  every field down to the ordered functions applied to it, with the YAML
+  behind each step. → [Atlas (navigator)](Atlas-navigator)
 
 ## P–Z
 
 - **Package trash** — Where a deleted pipeline package goes:
   `$XDG_STATE_HOME/ovid2/trash/pipelines/<name>-<timestamp>/`, with the
   run configs deleted alongside it. Restore it with `mv`.
-  → [Pipeline navigator](Pipeline-navigator)
+  → [Atlas (navigator)](Atlas-navigator)
+
+- **Pause** — Holding a running job at the next table boundary (between checks for
+  health runs) until it is resumed or cancelled.
+  → [Pause and resume](Monitoring-control#pause-and-resume)
 
 - **Pipeline (package)** — A Python package under `ovid2_pipelines.<name>` holding one source's
   formatters, mappers, dictionaries and fixer chains.
