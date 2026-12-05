@@ -75,7 +75,7 @@ A CDM for a new domain can also ship outside the core tree, in a
    declare its scope in `FIXER_SCOPES` (`generic` or a CDM name).
 3. Declare its column role in `config/fixers_catalogue.py::FIXER_COLUMN_ROLES`
    (which columns it reads, writes, or whether it drops rows; grammar in
-   `config/column_roles.py`). The [navigator](Atlas-navigator)
+   `config/column_roles.py`). The [navigator](Navigator)
    uses it to place the fixer on the right fields.
 4. Add a unit test with inline DataFrame builders.
 

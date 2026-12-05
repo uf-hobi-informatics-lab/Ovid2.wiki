@@ -28,7 +28,7 @@
 - [Submit — the job builder](Submit-the-job-builder)
 - [Pipelines](Pipelines)
 - [Workflows](Workflows)
-- [Atlas (navigator)](Atlas-navigator)
+- [Navigator](Navigator)
 - [Jobs & runs](Jobs-runs)
 - [Data Space explorer](Data-Space-explorer)
 - [Storage accounts & warehouses](Storage-accounts-warehouses)

@@ -117,7 +117,7 @@ read-only. Custom Python formatters are shown read-only.
 ### Open in navigator
 
 Every place that shows a package links to the
-[pipeline navigator](Atlas-navigator), opened on that package
+[pipeline navigator](Navigator), opened on that package
 (`/navigator?p=<package>`):
 
 | Where | Link |

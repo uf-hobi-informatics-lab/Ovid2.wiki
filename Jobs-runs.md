@@ -23,7 +23,7 @@ The status bar shows the job state and its actions:
 | **Download export** | finished export job | downloads the exported file |
 
 To **pause** a running job at the next table boundary (and resume it), use
-‖ / ▶ on its card in the [Atlas](Atlas-navigator#running-pausing-cancelling) or
+‖ / ▶ on its card in the [navigator](Navigator#running-pausing-stopping) or
 `POST /api/v1/jobs/{id}/pause|resume` — see
 [Pause and resume](Monitoring-control#pause-and-resume).
 
@@ -60,4 +60,4 @@ by part. See [Reading a health report](Reading-a-health-report).
 
 ---
 
-← Previous: [Atlas (navigator)](Atlas-navigator) · Next: [Data Space explorer](Data-Space-explorer) →
+← Previous: [Navigator](Navigator) · Next: [Data Space explorer](Data-Space-explorer) →

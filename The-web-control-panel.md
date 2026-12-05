@@ -91,7 +91,7 @@ Which links you see depends on your [role](Authentication-roles).
 | | Pipelines | saved pipeline configs: run, edit, schedule | [Pipelines](Pipelines) |
 | | Workflows | chain pipelines on a canvas; triggers, runs, rollback | [Workflows](Workflows) |
 | | Packages | installed pipeline packages, the pipeline builder, **Delete package** | [Pipeline packages](Pipelines#pipeline-packages) |
-| | Navigator | the Atlas: one line per workflow and pipeline, fitted to the page; run, pause, edit, lineage, UDFs | [Atlas](Atlas-navigator) |
+| | Navigator | one line per workflow and pipeline, fitted to the page; run history, run, pause, stop, input / output / engine, transforms, lineage, UDFs | [Navigator](Navigator) |
 | | Transforms | the reusable transform library (UDFs) | [Transform library](Pipelines#transform-library) |
 | | Jobs | history, live run pages, reports | [Jobs & runs](Jobs-runs) |
 | Explore | Data Space | browse, inspect and export any table | [Data Space](Data-Space-explorer) |
@@ -135,7 +135,7 @@ role or secret file), it is a drop-down list rather than a text box.
 - **[Submit](Submit-the-job-builder)** — Build and launch a job visually.
 - **[Pipelines](Pipelines)** — Saved configs and pipeline packages.
 - **[Workflows](Workflows)** — Chain pipelines on a canvas.
-- **[Navigator](Atlas-navigator)** — The Atlas: the whole workspace as one live board.
+- **[Navigator](Navigator)** — The whole workspace as one live board.
 - **[Jobs & runs](Jobs-runs)** — History, live canvas, reports.
 - **[Data Space](Data-Space-explorer)** — Browse, inspect and export tables.
 - **[Storage & warehouses](Storage-accounts-warehouses)** — Connections, addresses, engines.

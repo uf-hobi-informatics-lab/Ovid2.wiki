@@ -4,8 +4,8 @@ The `health` kind runs two families of declarative checks:
 
 - **PCORnet EDC / Data Characterization** checks (`DC 1.01` … `DC 4.03`);
 - **Ovid2 health panels**: primary-key uniqueness, valueset conformance,
-  null rate, future dates, freshness, mapping coverage, and orphan foreign
-  keys.
+  vocabulary conformance, null rate, future dates, freshness, mapping
+  coverage, and orphan foreign keys.
 
 It writes a durable `dcq_results` table and a browsable report.
 `dq_checks` runs the same engine but selects checks by report cycle only.
@@ -122,6 +122,30 @@ find leftovers with `SHOW TABLES LIKE 'OVID2_STG_%'` in that schema. Set
 `OVID2_SNOWPARK_STAGING_KEEP=1` to keep staging objects for debugging.
 
 Reading the output: [Reading a health report](Reading-a-health-report).
+
+## Vocabulary conformance
+
+`health.vocabulary_conformance` checks every column the CDM binds to a
+standard vocabulary (see [Vocabularies](Vocabularies)):
+`DX`, `CONDITION`, `LAB_LOINC`, `RESULT_SNOMED`, `RXNORM_CUI`, `NDC` and
+`MEDADMIN_CODE`. A column whose code system depends on a type column is
+checked once per code system, on the rows that type selects, so an
+ICD-9-CM diagnosis is never compared with ICD-10-CM.
+
+| Metric | Meaning |
+| --- | --- |
+| `CODED_ROWS` | rows with a code (null, blank and `NI` / `UN` / `OT` are not counted) |
+| `INVALID_CODE_ROWS`, `INVALID_CODE_PCT` | codes that are not in the vocabulary; the exception is raised above 5% |
+| `DEPRECATED_CODE_ROWS` | codes the vocabulary lists only as retired concepts |
+| `VOCABULARY_UNAVAILABLE` | the vocabulary file was not found, so the column was not checked |
+
+Codes are compared without case and without punctuation, so `E119`
+matches `E11.9`.
+
+The check reads the vocabulary slices under
+`$OVID2_MATERIAL_DIR/omop_cdm/v5.3/vocab_slices/`. Create them once per
+OMOP release with `ovid2 tools import-vocabulary`. Without them the check
+reports `VOCABULARY_UNAVAILABLE` and raises no exception.
 
 ---
 

@@ -130,7 +130,7 @@ To write a new op, see [Extending Ovid2](Extending-Ovid2#add-a-transform).
 
 ## Applying a UDF from the navigator
 
-The [pipeline navigator](Atlas-navigator) applies a computed
+The [pipeline navigator](Navigator) applies a computed
 column, a chain of functions or an existing chain to a field or table in
 one step, and shows where every chain is used.
 
