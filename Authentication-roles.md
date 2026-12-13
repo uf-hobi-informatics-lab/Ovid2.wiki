@@ -90,7 +90,7 @@ Use either method:
 
 ## 5. Manage users
 
-Use **Access → Users** to activate users, change roles, and disable or
+Use **Admin → Users** to activate users, change roles, and disable or
 enable accounts. See [Administration](Administration-users-approvals).
 
 ## Roles → capabilities
@@ -126,4 +126,4 @@ sign-in **on** (outside dev instances) and logs an error.
 
 ---
 
-← Previous: [Configuration](Configuration) · Next: [Secrets](Secrets) →
+← Previous: [System check and true test](System-check-and-true-test) · Next: [Secrets](Secrets) →

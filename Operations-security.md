@@ -2,6 +2,8 @@
 
 - **[Deployment](Deployment)** — systemd units, the reverse proxy, the host layout.
 - **[Configuration](Configuration)** — Every file and directory, and what lives where.
+- **[Settings profiles](Settings-profiles)** — Save, compare and switch the whole installation's settings.
+- **[System check & true test](System-check-and-true-test)** — One report on the whole installation, and a real run of the sample pipeline.
 - **[Authentication & roles](Authentication-roles)** — Google / Microsoft SSO, four roles, break-glass.
 - **[Secrets](Secrets)** — secrets.d, scoped executors, warn → enforce.
 - **[The Docker image](The-Docker-image)** — What it contains, and when to rebuild it.

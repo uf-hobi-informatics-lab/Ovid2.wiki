@@ -1,5 +1,9 @@
 *Install the package with the extras you need, bootstrap the config tree, and verify the host.*
 
+> [!TIP]
+> In a hurry? [`./install.sh`](Quick-test-with-the-installer) asks a few questions and gives
+> you a working Ovid2 in one folder, without Docker.
+
 ## 1. Install the package
 
 Ovid2 is a standard Python package. Choose one method:
@@ -109,4 +113,4 @@ connector jars and an Ovid2 wheel built from your checkout.
 
 ---
 
-← Previous: [Getting started](Getting-started) · Next: [First run — local, no Docker](First-run-local-no-Docker) →
+← Previous: [Single-user installation with the installer](Single-user-installation-with-the-installer) · Next: [First run — local, no Docker](First-run-local-no-Docker) →

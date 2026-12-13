@@ -1,6 +1,6 @@
 *Organise, design, share and export research reports built from finished runs — with a chart library, report themes and the assistant as planner.*
 
-The **Report Studio** (sidebar **Explore → Reports**, `/reports`) is where
+The **Report Studio** (sidebar **Data → Reports**, `/reports`) is where
 you keep and design reports. A report is a *layout* of sections and blocks
 (charts, KPI tiles, tables, text) drawn from one **report source**.
 

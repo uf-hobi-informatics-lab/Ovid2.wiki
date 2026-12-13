@@ -18,7 +18,7 @@ package. Then choose the database at run time.
 
 ### Web
 
-Open **Submit**, choose **Health**, and pick `pcornet_edc` under *Reusable
+Open **Run a pipeline**, choose **Health**, and pick `pcornet_edc` under *Reusable
 EDC / health labels*. For the source, choose a storage account, then the
 database and the schema. Then choose the output.
 

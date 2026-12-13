@@ -3,6 +3,8 @@
 This chapter takes you from an empty machine to a finished run. Pick the
 route that fits your environment; you can do the others later.
 
+- **[0 · Quick test](Quick-test-with-the-installer)** — Run `./install.sh` for a complete Ovid2 in one folder — no Docker — with a real test at the end.
+- **[0 · Single-user installation](Single-user-installation-with-the-installer)** — Let the installer set Ovid2 up in your account, start it with `ovid2 launch`, and bring a quick test along.
 - **[1 · Install](Install-Ovid2)** — Install the package, create the config tree, and check the host with `ovid2 doctor`.
 - **[2a · Local run (no Docker)](First-run-local-no-Docker)** — Run a tiny pipeline in-process on your laptop. Takes about five minutes.
 - **[2b · Docker run](First-run-Docker)** — Build the image and run the bundled example pipeline on an isolated Spark cluster.
@@ -35,4 +37,4 @@ Next: [Install Ovid2](Install-Ovid2).
 
 ---
 
-← Previous: [Glossary](Glossary) · Next: [Install Ovid2](Install-Ovid2) →
+← Previous: [Glossary](Glossary) · Next: [Quick test with the installer](Quick-test-with-the-installer) →

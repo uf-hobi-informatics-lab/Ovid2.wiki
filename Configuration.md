@@ -11,6 +11,7 @@
 | `…/llms/<name>.json` | | assistant model connections | `OVID2_LLMS_DIR` |
 | `…/pipelines/<name>.json` | | saved pipeline configs | — |
 | `…/settings.json` | | panel and worker settings | `OVID2_SETTINGS_FILE` |
+| `…/profiles/<name>.yaml` | | saved [settings profiles](Settings-profiles) | `OVID2_PROFILES_DIR` |
 | `…/secrets.d/*.json` | | secrets, mode 0600 | see [Secrets](Secrets) |
 | `~/.local/state/ovid2/` | `/var/lib/ovid2/` | `scheduler.db` (jobs, audit, users, approvals), archive | `XDG_STATE_HOME`, `OVID2_SCHEDULER_DB`, `OVID2_ARCHIVE_DIR` |
 | `$XDG_RUNTIME_DIR/ovid2/` | `/var/run/ovid2/` | event logs, per-run temp dirs, compose files | `XDG_RUNTIME_DIR`, `OVID2_WORK_DIR` |
@@ -64,4 +65,4 @@ Every environment variable: [Environment variables](Environment-variables).
 
 ---
 
-← Previous: [Deployment](Deployment) · Next: [Authentication & roles](Authentication-roles) →
+← Previous: [Deployment](Deployment) · Next: [Settings profiles](Settings-profiles) →

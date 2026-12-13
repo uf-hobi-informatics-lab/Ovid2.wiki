@@ -1,6 +1,6 @@
 *Browse every storage account as folders, inspect any table's fields and sample rows, and export it.*
 
-**Explore → Data Space** (`/dataspace`) needs `view_pipeline_data`
+**Data → Data Space** (`/dataspace`) needs `view_pipeline_data`
 (pipeline operator or above). The concept is explained in
 [The Data Space](The-Data-Space).
 
@@ -81,4 +81,4 @@ quick-download files are deleted after one hour.
 
 ---
 
-← Previous: [Jobs & runs](Jobs-runs) · Next: [Storage accounts & warehouses](Storage-accounts-warehouses) →
+← Previous: [Jobs & runs](Jobs-runs) · Next: [Storage & engines](Storage-engines) →

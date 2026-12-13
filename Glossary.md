@@ -28,6 +28,10 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **CDM** — Common Data Model — the target table shapes, keys and allowed values
   (`pcornet_7_0`, `omop_5_3`). → [Data models](Data-models-CDMs)
 
+- **Choose at run time** — A pipeline side (Input or Output) left unbound: the location is asked on
+  every run (Submit, the Run dialog, or a workflow's data link).
+  → [Pipelines](Pipelines)
+
 - **Column role** — What an op does to columns — reads, writes, drops rows — declared beside
   each transform, mapper op and fixer. The [navigator](#navigator) uses it
   to draw per-field lineage. → [Extending Ovid2](Extending-Ovid2)
@@ -83,7 +87,8 @@ Terms are alphabetical. Each entry links to the page that explains it.
   → [Engines](Engines)
 
 - **Engine** — The compute backend: `pyspark`, `databricks_spark`, `snowpark` or
-  `duckdb`. → [Engines](Engines)
+  `duckdb`. Listed under **Connect → Engines** (formerly "Warehouses").
+  → [Engines](Engines)
 
 - **Event log** — The append-only `events-<instance_id>.jsonl` file every run writes; the
   live views read it. → [Isolation & events](Isolation-events)
@@ -101,6 +106,10 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **Health check** — A declarative data-quality check — an EDC DC query or an Ovid2-native
   panel (freshness, null rate, orphan keys, …).
 
+- **Input / Output** — The two sides of a run: the exact [location](#location) it reads from and
+  the one it writes to. Every page picks them with the same location picker.
+  → [The web control panel](The-web-control-panel)
+
 - **Instance id** — `YYYYMMDD-HHMMSS-<6hex>`, minted once per run. It names the run's
   containers, network, temp dirs and event log — follow it to trace a run
   anywhere.
@@ -111,13 +120,17 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **Kind (run kind)** — The type of job: `etl`, `analysis`, `dq_checks`, `health`, `copy`,
   `move`, or `export`. → [Run kinds](Run-kinds)
 
+- **Location** — The panel's word for an [address](#address): a storage account plus the
+  exact folder, or `DATABASE/SCHEMA`, a run reads or writes. Saved ones are
+  listed on **Storage → Locations**. → [Storage](Connections-addresses)
+
 - **Mapper** — A spec listing ops (`translate_by_dict`, `hash_id`, …) that translate
   column values during the map stage. → [Mapper specs](Mapper-specs)
 
 - **MCP** — Model Context Protocol — the standard Agent Ovid uses to expose tools to
   AI clients. → [Agent Ovid (MCP)](Agent-Ovid-MCP)
 
-- **Navigator** — The web page (**Operate → Navigator**) that draws the whole workspace as
+- **Navigator** — The web page (**Build → Navigator**) that draws the whole workspace as
   one board — every workflow and saved pipeline across storage, compute and
   algorithms — where you run, pause, resume and edit pipelines, and trace
   every field down to the ordered functions applied to it, with the YAML
@@ -150,6 +163,9 @@ Terms are alphabetical. Each entry links to the page that explains it.
 
 - **Stager** — The bridge that moves data between an engine and a driver (e.g. Snowpark
   ↔ S3).
+
+- **Storage account** — The panel's word for a [connection](#connection): how to reach one
+  system where data lives. → [Storage & engines](Storage-engines)
 
 - **Transform** — A CDM-agnostic DataFrame op (`trim`, `dedup`, `unpivot`, …) from the
   public library. → [Transforms](Transforms-library)

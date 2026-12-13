@@ -28,7 +28,7 @@ run Ovid2 to read it.
    shareable, exportable report in the [Report Studio](Report-Studio)
 
 > [!TIP]
-> Every CDM can be browsed in the web panel under **Configure → CDMs**:
+> Every CDM can be browsed in the web panel under **Admin → CDMs**:
 > tables, fields, types, keys and allowed values. The generated
 > [CDM reference](CDMs-vocabularies) shows the same information.
 

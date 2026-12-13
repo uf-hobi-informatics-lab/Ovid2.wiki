@@ -6,6 +6,8 @@
 - [Glossary](Glossary)
 
 **02 · [Getting started](Getting-started)**
+- [Quick test with the installer](Quick-test-with-the-installer)
+- [Single-user installation with the installer](Single-user-installation-with-the-installer)
 - [Install Ovid2](Install-Ovid2)
 - [First run — local, no Docker](First-run-local-no-Docker)
 - [First run — Docker](First-run-Docker)
@@ -31,7 +33,7 @@
 - [Navigator](Navigator)
 - [Jobs & runs](Jobs-runs)
 - [Data Space explorer](Data-Space-explorer)
-- [Storage accounts & warehouses](Storage-accounts-warehouses)
+- [Storage & engines](Storage-engines)
 - [Configure — LLMs, secrets, CDMs, settings, setup](Configure-LLMs-secrets-CDMs-settings-setup)
 - [Administration — users & approvals](Administration-users-approvals)
 - [Workspaces](Workspaces)
@@ -68,6 +70,7 @@
 
 **08 · [Assistant & agents](Assistant-agents)**
 - [Sessions, history & context](Sessions-history-context)
+- [Draft mode, plans and the guardrail](Draft-mode-plans-and-the-guardrail)
 - [Assistant tools](Assistant-tools)
 - [Agent Ovid (MCP)](Agent-Ovid-MCP)
 - [Approvals](Approvals)
@@ -75,6 +78,8 @@
 **09 · [Operations & security](Operations-security)**
 - [Deployment](Deployment)
 - [Configuration](Configuration)
+- [Settings profiles](Settings-profiles)
+- [System check and true test](System-check-and-true-test)
 - [Authentication & roles](Authentication-roles)
 - [Secrets](Secrets)
 - [The Docker image](The-Docker-image)

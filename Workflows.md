@@ -1,6 +1,6 @@
 *Chain saved pipelines on a canvas — pass one step's output to the next, run them in order, branch on what a step produced, fan out and join back — triggered by a schedule or a watched folder, with automatic rollback on failure.*
 
-**Operate → Workflows** (`/workflows`) chains saved
+**Build → Workflows** (`/workflows`) chains saved
 [pipeline configs](Pipelines) into one automated run. A workflow is a
 small graph:
 
