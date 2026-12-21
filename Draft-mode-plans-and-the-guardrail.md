@@ -86,4 +86,4 @@ plans). See also [Assistant tools](Assistant-tools) and
 
 ---
 
-← Previous: [Sessions, history & context](Sessions-history-context) · Next: [Assistant tools](Assistant-tools) →
+← Previous: [Sessions, history & context](Sessions-history-context) · Next: [Editing pages with Agent Ovid](Editing-pages-with-Agent-Ovid) →

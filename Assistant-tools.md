@@ -178,4 +178,4 @@ checks the catalogue against this list on every commit.
 
 ---
 
-← Previous: [Draft mode, plans and the guardrail](Draft-mode-plans-and-the-guardrail) · Next: [Agent Ovid (MCP)](Agent-Ovid-MCP) →
+← Previous: [Voice mode](Voice-mode) · Next: [Agent Ovid (MCP)](Agent-Ovid-MCP) →

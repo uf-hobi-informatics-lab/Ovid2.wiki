@@ -71,6 +71,9 @@
 **08 · [Assistant & agents](Assistant-agents)**
 - [Sessions, history & context](Sessions-history-context)
 - [Draft mode, plans and the guardrail](Draft-mode-plans-and-the-guardrail)
+- [Editing pages with Agent Ovid](Editing-pages-with-Agent-Ovid)
+- [Pressing page controls](Pressing-page-controls)
+- [Voice mode](Voice-mode)
 - [Assistant tools](Assistant-tools)
 - [Agent Ovid (MCP)](Agent-Ovid-MCP)
 - [Approvals](Approvals)
