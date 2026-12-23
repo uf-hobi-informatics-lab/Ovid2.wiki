@@ -7,10 +7,11 @@ only the executor touches data.**
 | | In-panel assistant | Agent Ovid (MCP) |
 | --- | --- | --- |
 | Where | the robot button on the panel's right rail | any MCP client (desktop assistants, IDEs, agents) |
-| Reads | GET-only API tools, with your role capped at operator | the 101 typed MCP tools |
+| Reads | GET-only API tools, with your role capped at operator | the 124 typed MCP tools |
 | Acts | proposals, draft jobs and UI changes **you** click to run | submits, edits, cancels, behind RBAC and approvals |
 | Models | yours: any OpenAI-compatible endpoint, plus an optional decision model | the client's model |
 | Memory | saved **sessions** per user, searchable ([Sessions](Sessions-history-context)) | the client's own |
+| Voice | optional hands-free [voice mode](Voice-mode), speech handled on your server | the client's own |
 | Guide | [Assistant tools](Assistant-tools) | [Agent Ovid (MCP)](Agent-Ovid-MCP) |
 
 ## Configure the assistant

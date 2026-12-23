@@ -186,6 +186,12 @@ Terms are alphabetical. Each entry links to the page that explains it.
 - **Valueset** — The bounded list of allowed values for a CDM column (e.g. PCORnet
   `DX_TYPE`).
 
+- **Voice mode** — Talking to Agent Ovid instead of typing. Press **Talk** next to the chat
+  box; speech is turned into text and answers back into speech by a local
+  service (`ovid2 voice serve`), and audio never leaves the host. It keeps
+  going with the panel closed and ends when you say "end the conversation".
+  → [Voice mode](Voice-mode)
+
 - **Worker** — `ovid2 web-worker`, the daemon that takes queued jobs and runs them.
 
 ---

@@ -1,4 +1,4 @@
-*Run the MCP server, connect a client, authenticate it, and understand its 101 tools.*
+*Run the MCP server, connect a client, authenticate it, and understand its 124 tools.*
 
 `ovid2 mcp` is a **Model Context Protocol** server. It exposes Ovid2 to AI
 agents as typed tools. Each tool is a thin wrapper over one `/api/v1`
