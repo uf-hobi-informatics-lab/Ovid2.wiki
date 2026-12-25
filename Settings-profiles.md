@@ -108,8 +108,8 @@ Two things differ from the terminal:
 
 - The panel never writes the environment file. Runtime changes are listed as
   *waiting for a terminal*, with the command to run on the server.
-- Switching sign-in off, and deleting a stored profile, wait for an approval
-  on the Approvals page.
+- Switching sign-in off, and deleting a stored profile, wait for a second
+  person's [approval](Approvals).
 
 ## What an apply does
 

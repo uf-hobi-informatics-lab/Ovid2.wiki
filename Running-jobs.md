@@ -21,8 +21,8 @@ tables, stages, engine and workers. Choose whichever suits you.
 
 ### Web
 
-Use **Run → Run a pipeline**, or click **run** on a saved pipeline. See
-[Submit](Submit-the-job-builder).
+Use **Run → Run a pipeline**, or press ▶ on a saved pipeline. See
+[Run a pipeline](Run-a-pipeline).
 
 ### CLI
 

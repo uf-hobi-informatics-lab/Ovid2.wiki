@@ -54,6 +54,10 @@ Terms are alphabetical. Each entry links to the page that explains it.
   assistant's context meter.
   → [Sessions, history & context](Sessions-history-context#the-context-meter)
 
+- **Characterization** — The counts behind the EDC checks and the PCORnet EDC report, saved by an EDC
+  checks run as `dcq_characterization`.
+  → [Numbers behind the checks](Health-EDC-checks#numbers-behind-the-checks)
+
 - **Contract test** — A test under `tests/contract/` that enforces a repository-wide
   invariant. → [Invariants](Invariants-contract-tests)
 

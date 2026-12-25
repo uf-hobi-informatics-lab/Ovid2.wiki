@@ -27,11 +27,11 @@
 
 **04 · [The web control panel](The-web-control-panel)**
 - [Dashboard](Dashboard)
-- [Submit — the job builder](Submit-the-job-builder)
+- [Run a pipeline](Run-a-pipeline)
 - [Pipelines](Pipelines)
 - [Workflows](Workflows)
 - [Navigator](Navigator)
-- [Jobs & runs](Jobs-runs)
+- [Runs](Runs)
 - [Data Space explorer](Data-Space-explorer)
 - [Storage & engines](Storage-engines)
 - [Configure — LLMs, secrets, CDMs, settings, setup](Configure-LLMs-secrets-CDMs-settings-setup)

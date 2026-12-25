@@ -3,7 +3,8 @@
 A `health` or `dq_checks` run produces:
 
 - a **results table**, `dcq_results`, at its output address: one row per
-  check per metric;
+  check per metric. A run of the whole package `dcq_v7_03` also writes
+  `dcq_characterization`, the counts behind the checks;
 - a **report** at `/runs/<instance_id>/report` in the web panel. Press
   **Open in Report Studio** there to build a designed, shareable and
   exportable report from it (see [Report Studio](Report-Studio)).
